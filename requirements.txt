@@ -1,0 +1,15 @@
+# Requirements for School Data Extraction Script
+# Install with: pip install -r requirements.txt
+
+# Web scraping and HTTP requests
+requests>=2.32.0
+
+# HTML parsing
+beautifulsoup4>=4.14.0
+
+# Data processing (optional, for Excel export)
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# Additional utilities
+lxml>=4.9.0
